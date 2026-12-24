@@ -125,7 +125,13 @@ The solution was completed, tested, and submitted. The project documentation des
 
 ## Screenshots
 
-Add screenshots to [`assets/screenshots/`](assets/screenshots/) and update this section with short captions. Use sanitized or sample data only. Do not include client names, personal email addresses, or other confidential information.
+### Custom email notification plan
+
+The app lets users define how many reminder emails should be sent at different points in the reminder lifecycle. In this example, the plan starts with one email per day and increases the daily count as the due date approaches. Users can add stages or reset the plan to the defaults.
+
+![Customize email plan screen](assets/screenshots/1795885301870_image.png)
+
+Use sanitized or sample data only. Do not include client names, personal email addresses, or other confidential information.
 
 ## Repository structure
 
