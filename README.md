@@ -125,13 +125,33 @@ The solution was completed, tested, and submitted. The project documentation des
 
 ## Screenshots
 
-### Custom email notification plan
+The repository currently includes four application screenshots covering reminder setup, notification configuration, reminder management, and change history.
 
-The app lets users define how many reminder emails should be sent at different points in the reminder lifecycle. In this example, the plan starts with one email per day and increases the daily count as the due date approaches. Users can add stages or reset the plan to the defaults.
+### Create Reminder
+
+The form captures the PSL, reminder type, importance, start and due dates, notification frequency, relevant person, CC recipient, optional manager escalation, recurrence, and attachments. The email-plan summary is visible before saving.
+
+![Create Reminder screen](assets/screenshots/1796039636294_image.png)
+
+### Customize Email Plan
+
+Users can set the number of emails sent per day at different stages. This example starts with one email per day and increases the frequency as the due date approaches. Users can add stages or reset the plan.
 
 ![Customize email plan screen](assets/screenshots/1795885301870_image.png)
 
-Use sanitized or sample data only. Do not include client names, personal email addresses, or other confidential information.
+### Change Reminder
+
+The reminder register provides search and filters, and shows each reminder's importance, due date, days left, relevant person, and status. Users can edit, close, or open the reminder's history.
+
+![Change Reminder screen](assets/screenshots/1796183203363_image.png)
+
+### Reminder History
+
+The history view records actions and field-level changes, including the old and new values, the person who made the change, and the date and time.
+
+![Reminder history screen](assets/screenshots/1796183226753_image.png)
+
+Screenshots use masked or sample values. Review any future screenshots for client names, personal email addresses, and other confidential information before publishing.
 
 ## Repository structure
 
